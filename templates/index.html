@@ -63,10 +63,21 @@
                             <button type="button" class="style-btn" data-style="funny">Creative</button>
                         </div>
 
+
+
                         <div class="extension-toggle">
                             <span class="control-label">Extensions: <span id="selectedCount">2 selected</span></span>
                         </div>
                     </div>
+                    <!-- Add this new mobile toggle element in your HTML, right after the controls-wrapper div and before the extensions-grid-container -->
+
+                    <!-- Mobile Extension Toggle (only visible on mobile) -->
+                    <div class="extension-toggle-mobile" id="extensionToggleMobile">
+                        <span class="control-label">Extensions: <span id="selectedCountMobile">2 selected</span></span>
+                        <i class="fas fa-chevron-down extension-toggle-arrow"></i>
+                    </div>
+
+<!-- The rest remains the same - your existing extensions-grid-container stays as is -->
 
                     <!-- Extensions Grid (Updated 2x6 Layout) -->
                     <div class="extensions-grid-container" id="extensionsContainer">
